@@ -21,5 +21,9 @@ achievement data of each game so that patient can know their active range and re
 #### Game
 > We made game out of unity3D. Player should get rid of moving obstacles with 2 command. The farther player hit the object, the more they get as score. Player don't have to move and stand still to play this game.
 
-## 3. How to use this project
+## 3. How to build this project on your device
 First, you need MYO band. It is no longer available on the internet nor off-line. But you can get MYO sdk from [here](https://support.getmyo.com/hc/en-us/articles/360018409792-Myo-Connect-SDK-and-firmware-downloads).
+
+Connect SDK to unity and you are all set to use this application.
+
+Download this code on your desktop and import to unity project. Now you are ready to use our project.
