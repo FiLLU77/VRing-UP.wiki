@@ -24,6 +24,8 @@
 
 ***
 
+# Handle the MYO
+
 ### Box4android.cs
 > Recognition according to environment (Android or Unity Console)
 
@@ -93,3 +95,48 @@
                 result_wout++;
             }
     }
+
+***
+
+# VR GUI
+
+### main_GUI.cs
+> Hide or show GUI
+
+         text.gameObject.SetActive(true);
+         btn.gameObject.SetActive(false);
+
+> Keep live to GUI in Unity life cycle
+
+         DontDestroyOnLoad(this);
+
+> Time count
+
+       timeLabel.SetActive(true);
+            timeCount -= Time.deltaTime;
+            // if (Mathf.Approximately(timeCount,Mathf.Epsilon))
+            if (timeCount < Mathf.Epsilon)
+            {
+                SceneManager.LoadScene("main");
+            }
+            timeLabel.text = string.Format("{0:N0}", timeCount);
+
+### GazeInteraction.cs
+   
+> VR gaze control
+
+    if (gazedAt)
+        {
+            timer += Time.deltaTime;
+
+            if (timer >= gazeTime)
+            {
+                // execute pointerdown handler
+                ExecuteEvents.Execute(gameObject, new PointerEventData(EventSystem.current), ExecuteEvents.pointerDownHandler);
+                timer = 0f;
+            }
+            if (SceneManager.GetActiveScene().buildIndex == 0&&start ==1)
+            {
+                text.GetComponent<Text>().text = "게임을 진행해주세요";
+            }
+        }
