@@ -5,10 +5,12 @@
 ***
 //create Random object 
  Bots = GameObject.FindGameObjectsWithTag("Bot");
-...
+
+***
 //repeating
 InvokeRepeating("spawnEnemy" ...
 
+***
 void spawnEnemy() {
 //spawmPoint is a range about each point
         spawnPoint.x = UnityEngine.Random.Range(-40-level, -70-level);
@@ -23,4 +25,3 @@ void spawnEnemy() {
 	}
 
 ***
-
