@@ -3,7 +3,6 @@
 
 # scrip.cs
 ***
-//create Random object 
 Bots = GameObject.FindGameObjectsWithTag("Bot");
 
 ***
