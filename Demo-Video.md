@@ -1,3 +1,3 @@
 ## Demo video
-.
-<iframe width="560" height="315" src="https://www.youtube.com/embed/0ZqQIIqKyiI" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+
+[![VRing-up](http://img.youtube.com/vi/C7JMUGOFiRk/0.jpg)](http://www.youtube.com/watch?v=C7JMUGOFiRk?t=0s)
